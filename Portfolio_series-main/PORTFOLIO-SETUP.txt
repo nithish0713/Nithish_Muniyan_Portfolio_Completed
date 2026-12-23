@@ -1,0 +1,22 @@
+NITHISH MUNIYAN — THE SERIES
+
+This is your personalized version of the portfolio source.
+
+RUN LOCALLY
+1. Open this folder in VS Code.
+2. Open Terminal > New Terminal.
+3. Run: npm install
+4. Run: npm run dev
+5. Open the localhost URL printed by Vite.
+
+EDIT YOUR CONTENT
+Most portfolio content is in src/data/portfolio.ts.
+
+PERSONAL ITEMS TO ADD LATER
+- Your professional photo is installed at public/assets/nithish-photo.webp.
+- Your email address is configured in src/data/portfolio.ts and used by the contact links.
+- Add your latest resume PDF to public/assets and set profile.resumePdf. The resume PDF buttons are intentionally hidden until a real PDF is added.
+- Add certificate verification URLs where you have them. Current certificate links point to issuer platforms, not individual verification pages.
+
+PROJECT STATUS
+DrainGuard / HydroGuard is labelled as in development. Do not present it as a completed deployed product until it is built and tested.
