@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { profile } from '../data/portfolio';
-import { useScrollLock } from '../hooks/smoothScroll';
-import { useMedia } from '../hooks/useMedia';
+import { profile } from './data/portfolio';
+import { useScrollLock } from './hooks/smoothScroll';
+import { useMedia } from './hooks/useMedia';
 import { EASE } from './fx';
 import { ResumeSheet } from './ResumeViewer';
 
@@ -58,3 +58,4 @@ export default function ResumeModal({ onClose }: { onClose: () => void }) {
     </motion.div>
   );
 }
+

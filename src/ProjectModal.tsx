@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { projects, type Project } from '../data/portfolio';
-import { useScrollLock } from '../hooks/smoothScroll';
+import { projects, type Project } from './data/portfolio';
+import { useScrollLock } from './hooks/smoothScroll';
 import { EASE, Magnetic } from './fx';
 import { ProjectArt } from './Poster';
 
@@ -194,3 +194,4 @@ export default function ProjectModal({ project, onClose, onSwitch }: { project: 
     </motion.div>
   );
 }
+

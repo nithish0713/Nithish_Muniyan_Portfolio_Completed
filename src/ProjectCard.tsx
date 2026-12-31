@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import type { Project } from '../data/portfolio';
+import type { Project } from './data/portfolio';
 import { EASE, Tilt } from './fx';
 import { ProjectArt } from './Poster';
 
@@ -73,3 +73,4 @@ export default function ProjectCard({ project, index, onOpen }: { project: Proje
     </motion.article>
   );
 }
+

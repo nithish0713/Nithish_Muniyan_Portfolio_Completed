@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { profile } from '../data/portfolio';
-import { useReducedMotionPref } from '../hooks/useMedia';
+import { profile } from './data/portfolio';
+import { useReducedMotionPref } from './hooks/useMedia';
 import { EASE, Magnetic } from './fx';
 
 /**
@@ -154,3 +154,4 @@ export default function OpeningSequence({ onDone }: { onDone: () => void }) {
     </motion.div>
   );
 }
+

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import type { Episode } from '../data/portfolio';
+import type { Episode } from './data/portfolio';
 import { EASE, Tilt } from './fx';
 import { PosterBackdrop } from './Poster';
 
@@ -47,3 +47,4 @@ export default function EpisodeCard({ episode, index }: { episode: Episode; inde
     </motion.article>
   );
 }
+

@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { profile, viewerProfiles, type ProfileId } from '../data/portfolio';
+import { profile, viewerProfiles, type ProfileId } from './data/portfolio';
 import { EASE } from './fx';
 
 export function ProfileAvatar({ id, size = 'lg' }: { id: ProfileId; size?: 'sm' | 'lg' }) {
@@ -79,3 +79,4 @@ export default function ProfileSelector({ onPick }: { onPick: (id: ProfileId) =>
     </motion.div>
   );
 }
+

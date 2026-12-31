@@ -1,6 +1,6 @@
 import { useRef, type ReactNode } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { useTrackProgress } from '../hooks/sectionProgress';
+import { useTrackProgress } from './hooks/sectionProgress';
 
 /**
  * A section of the series. Fades up out of black with a short blur-to-focus,
@@ -19,3 +19,4 @@ export default function Scene({ id, children, className = '' }: { id: string; ch
     </motion.section>
   );
 }
+

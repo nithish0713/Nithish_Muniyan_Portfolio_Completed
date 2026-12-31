@@ -1,8 +1,8 @@
 import { useRef } from 'react';
 import { motion, useMotionValue, useScroll, useSpring, useTransform } from 'framer-motion';
-import { achievements, certifications, education, profile, projects, type ProfileId } from '../data/portfolio';
-import { useFinePointer } from '../hooks/useMedia';
-import { useSmoothScroll } from '../hooks/smoothScroll';
+import { achievements, certifications, education, profile, projects, type ProfileId } from './data/portfolio';
+import { useFinePointer } from './hooks/useMedia';
+import { useSmoothScroll } from './hooks/smoothScroll';
 import { EASE, Magnetic, Particles } from './fx';
 import { SeriesMark } from './Poster';
 
@@ -207,3 +207,4 @@ function FloatChip({ text, sub, pos, depth, index, mx, my }: { text: string; sub
     </motion.div>
   );
 }
+

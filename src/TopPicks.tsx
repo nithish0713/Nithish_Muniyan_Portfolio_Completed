@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { motion } from 'framer-motion';
-import { topPicks } from '../data/portfolio';
+import { topPicks } from './data/portfolio';
 import { EASE, SectionHeading } from './fx';
 import { PosterBackdrop } from './Poster';
 import { RailButtons } from './Rail';
@@ -48,3 +48,4 @@ export default function TopPicks() {
     </>
   );
 }
+

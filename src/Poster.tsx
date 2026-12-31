@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { Palette, Project } from '../data/portfolio';
+import type { Palette, Project } from './data/portfolio';
 
 /**
  * Generated "key art" for thumbnails — layered gradients, light falloff and a motif.
@@ -104,3 +104,4 @@ export function SeriesMark({ className = '' }: { className?: string }) {
     </span>
   );
 }
+

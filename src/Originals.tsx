@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useScroll, useSpring, useTransform } from 'framer-motion';
-import { profile, projects, type Project } from '../data/portfolio';
-import { useDesktop, useReducedMotionPref } from '../hooks/useMedia';
+import { profile, projects, type Project } from './data/portfolio';
+import { useDesktop, useReducedMotionPref } from './hooks/useMedia';
 import { EASE, RevealText } from './fx';
 import ProjectCard from './ProjectCard';
 
@@ -117,3 +117,4 @@ function RailOriginals({ onOpen }: { onOpen: (p: Project) => void }) {
     </div>
   );
 }
+

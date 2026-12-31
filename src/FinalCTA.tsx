@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { profile } from '../data/portfolio';
-import { useSmoothScroll } from '../hooks/smoothScroll';
+import { profile } from './data/portfolio';
+import { useSmoothScroll } from './hooks/smoothScroll';
 import { EASE, Magnetic, Particles } from './fx';
 import { SeriesMark } from './Poster';
 
@@ -99,3 +99,4 @@ export default function FinalCTA({ onReplay }: { onReplay: () => void }) {
     </section>
   );
 }
+

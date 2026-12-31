@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-motion';
-import { sectionMeta, viewerProfiles, type ProfileId, type SectionId } from '../data/portfolio';
-import { useSmoothScroll } from '../hooks/smoothScroll';
+import { sectionMeta, viewerProfiles, type ProfileId, type SectionId } from './data/portfolio';
+import { useSmoothScroll } from './hooks/smoothScroll';
 import { SeriesMark } from './Poster';
 import { ProfileAvatar } from './ProfileSelector';
 import { EASE } from './fx';
@@ -182,3 +182,4 @@ function NavLink({ label, active, onClick }: { label: string; active: boolean; o
     </button>
   );
 }
+

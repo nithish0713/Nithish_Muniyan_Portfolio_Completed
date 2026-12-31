@@ -1,9 +1,9 @@
 import { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { sectionMeta, type SectionId } from '../data/portfolio';
-import { useWatchProgress } from '../hooks/sectionProgress';
-import { useSmoothScroll } from '../hooks/smoothScroll';
-import { useFinePointer } from '../hooks/useMedia';
+import { sectionMeta, type SectionId } from './data/portfolio';
+import { useWatchProgress } from './hooks/sectionProgress';
+import { useSmoothScroll } from './hooks/smoothScroll';
+import { useFinePointer } from './hooks/useMedia';
 import { EASE, RevealText } from './fx';
 import { PosterBackdrop } from './Poster';
 import { RailButtons } from './Rail';
@@ -77,3 +77,4 @@ export default function ContinueWatching({ order }: { order: SectionId[] }) {
     </section>
   );
 }
+

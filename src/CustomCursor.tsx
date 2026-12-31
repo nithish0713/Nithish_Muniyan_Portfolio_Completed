@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useMotionValue, useSpring } from 'framer-motion';
-import { useFinePointer, useReducedMotionPref } from '../hooks/useMedia';
+import { useFinePointer, useReducedMotionPref } from './hooks/useMedia';
 
 const LABELS: Record<string, string> = { view: 'VIEW', play: '▶', link: '↗', drag: '↔', close: '✕' };
 
@@ -86,3 +86,4 @@ export default function CustomCursor() {
     </motion.div>
   );
 }
+

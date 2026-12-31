@@ -1,6 +1,6 @@
 import { useEffect, useRef, type ReactNode, type PointerEvent as RPointerEvent } from 'react';
 import { motion, useMotionValue, useSpring, useTransform, type HTMLMotionProps } from 'framer-motion';
-import { useFinePointer, useReducedMotionPref } from '../hooks/useMedia';
+import { useFinePointer, useReducedMotionPref } from './hooks/useMedia';
 
 export const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -205,3 +205,4 @@ export function Particles({ count = 46, color = '255,90,110', className = '' }: 
 
   return <canvas ref={ref} aria-hidden className={`pointer-events-none absolute inset-0 h-full w-full ${className}`} />;
 }
+
